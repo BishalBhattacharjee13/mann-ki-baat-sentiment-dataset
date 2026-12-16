@@ -18,5 +18,5 @@ songs and poems removed, speaker labelled, unique Sentence_ID added.
 Transcripts from the Press Information Bureau (PIB) website.
 
 ## Author
-Bishal Bhattacharjee, MCA 3rd Semester, Assam University Silchar
-Guide: Dr. Rahul Kumar Chawda
+Bishal Bhattacharjee, MCA 3rd Semester, Assam University, Silchar
+Guide: Asst. Prof. (Dr.) Rahul Kumar Chawda, Assam University, Silchar
