@@ -5,7 +5,7 @@ of Mann Ki Baat (October 2014 till present).
 
 - Episodes: 137
 - Sentences: 30,667
-- File: mann_ki_baat_sentences.csv
+- File: sentences_dataset_main.csv
 
 ## Columns
 Sentence_ID, Month, Year, Speaker, Sentence
